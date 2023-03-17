@@ -1,4 +1,4 @@
-## Grid
+# `Grid`
 
 Mathberet's grid is created with [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout), a drag-n-drop + resize grid component for react. View their [docs](https://github.com/react-grid-layout/react-grid-layout#usage) and [demos](https://github.com/react-grid-layout/react-grid-layout#demos) for reference!
 
@@ -22,3 +22,6 @@ To edit Mathberet pages, we use different types of block components, each suffix
 
 🚧
 
+# `ToolsPanel`
+
+🚧
